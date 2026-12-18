@@ -1,0 +1,3 @@
+*.pem -text
+*.sig -text
+channel.json -text
