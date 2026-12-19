@@ -1,4 +1,4 @@
-Rillforge 0.2.0 — third-party notices
+Rillforge 0.2.1 — third-party notices
 
 Includes a modified OpenAI Codex CLI (rust-v0.177.4, commit 50c90d2e9294930c2a5ee77eb106498f1e2a096e). Rillforge changes the branding, connection defaults, model transport and local harness integration. No affiliation or endorsement is implied.
  OpenAI Codex

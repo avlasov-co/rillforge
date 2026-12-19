@@ -4,19 +4,23 @@ Rillforge runs coding agents on your computer. Connect a model on your network o
 
 [Downloads and release notes](https://github.com/avlasov-co/rillforge/releases) · [Getting started](GETTING_STARTED.md) · [Privacy](PRIVACY.md) · [Security](SECURITY.md)
 
-## 0.2.0 public beta
+## 0.2.1 public beta
 
 This repository hosts distribution materials and documentation. A build is available when it appears under **Releases**. GitHub's automatic source archives contain the documentation tree. Choose a platform package from the release assets.
 
 | Platform | Package |
 | --- | --- |
-| macOS on Apple silicon | [Desktop DMG](https://github.com/avlasov-co/rillforge/releases/download/v0.2.0/Rillforge-macOS-arm64.dmg) · [CLI](https://github.com/avlasov-co/rillforge/releases/download/v0.2.0/Rillforge-CLI-macOS-arm64.tar.gz) |
-| Windows x64 | [Installer](https://github.com/avlasov-co/rillforge/releases/download/v0.2.0/Rillforge-Windows-x64-Setup.exe) · [Portable ZIP](https://github.com/avlasov-co/rillforge/releases/download/v0.2.0/Rillforge-Windows-x64.zip) |
-| Linux x64 | [Debian](https://github.com/avlasov-co/rillforge/releases/download/v0.2.0/Rillforge-Linux-x64.deb) · [AppImage](https://github.com/avlasov-co/rillforge/releases/download/v0.2.0/Rillforge-Linux-x64.AppImage) · [Portable](https://github.com/avlasov-co/rillforge/releases/download/v0.2.0/Rillforge-Linux-x64.tar.gz) |
-| Android | [Release APK](https://github.com/avlasov-co/rillforge/releases/download/v0.2.0/Rillforge-Android-release.apk) |
-| iOS | Separate Apple distribution. No public IPA. |
+| macOS on Apple silicon | [Desktop DMG](https://github.com/avlasov-co/rillforge/releases/download/v0.2.1/Rillforge-macOS-arm64.dmg) · [CLI](https://github.com/avlasov-co/rillforge/releases/download/v0.2.1/Rillforge-CLI-macOS-arm64.tar.gz) |
+| Windows x64 | [Installer](https://github.com/avlasov-co/rillforge/releases/download/v0.2.1/Rillforge-Windows-x64-Setup.exe) · [Portable ZIP](https://github.com/avlasov-co/rillforge/releases/download/v0.2.1/Rillforge-Windows-x64.zip) · [CLI](https://github.com/avlasov-co/rillforge/releases/download/v0.2.1/Rillforge-CLI-Windows-x64.zip) |
+| Linux x64 | [Debian](https://github.com/avlasov-co/rillforge/releases/download/v0.2.1/Rillforge-Linux-x64.deb) · [AppImage](https://github.com/avlasov-co/rillforge/releases/download/v0.2.1/Rillforge-Linux-x64.AppImage) · [Portable](https://github.com/avlasov-co/rillforge/releases/download/v0.2.1/Rillforge-Linux-x64.tar.gz) · [CLI](https://github.com/avlasov-co/rillforge/releases/download/v0.2.1/Rillforge-CLI-Linux-x64.tar.gz) |
+| Android | [Release APK](https://github.com/avlasov-co/rillforge/releases/download/v0.2.1/Rillforge-Android-release.apk) |
+| iOS | [Unsigned IPA](https://github.com/avlasov-co/rillforge/releases/download/v0.2.1/Rillforge-iOS-unsigned.ipa) for personal signing and provisioning |
 
 **Windows builds have no Authenticode publisher signature.** Windows may display an unknown publisher warning. The Mac app is Developer ID signed and notarized. Verify the signed checksums for every platform before installing.
+
+## Switch accounts
+
+Before signing out, save a sign-in key in a password manager or make sure you have another device signed in. Choose **Account → Log out or switch account**. Sign back in with your private key or a fresh device code to return to your workspace. [Account guide](GETTING_STARTED.md#switch-accounts)
 
 ## Choose a connection
 

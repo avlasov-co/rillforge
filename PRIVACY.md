@@ -1,4 +1,4 @@
-# Privacy in Rillforge 0.2.0
+# Privacy in Rillforge 0.2.1
 
 ## Local use
 
@@ -14,3 +14,7 @@ Browser automation can submit forms and reach network resources. Visual processi
 * Enabling automatic desktop update checks contacts GitHub on launch at most once a day. Manual updates, visiting this repository and downloading releases also expose ordinary request metadata to GitHub.
 
 To end access, remove device pairings and ask the server operator to revoke the account or remove server records. Uninstalling an app can leave credentials, configuration and history on disk. Never post credentials or sensitive logs in public issues.
+
+## Signing out
+
+The account server stores a digest of the reusable sign-in key. A new key invalidates the previous key. Sign-out clears this client’s active credentials. Account workspaces, model credentials and saved pairings can remain on the device so you can return to them. Logging out does not delete server records or erase local files.
