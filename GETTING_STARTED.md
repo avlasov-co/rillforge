@@ -27,3 +27,11 @@ Open Devices on your own computer, choose the project and create a pairing code.
 After active turns finish, run `rillforge stop` before replacing a previous host. Update the desktop app, CLI and background listener together. A legacy private account may need a fresh server device code. Preserve your old workspace and credentials until migration has been verified.
 
 Desktop update checks are optional under Usage. The CLI supports `rillforge update` and `rillforge update --download`. Updates require a signed channel for the target platform. Installation is manual.
+
+## Use an existing account
+
+1. On a signed-in desktop, open **Devices → Add a device to my account**. Keep the short-lived code private. The terminal equivalent is `rillforge add-device`.
+2. On the new device, choose **I have an invitation** and paste the account device code. The new device needs a route to the account server. Owner access requires its private listener.
+3. An owner sees **Users** and the global dashboard under **Usage**. A member sees personal usage only. Independent local use has no server administration.
+
+Use a separate OS user for another person. For isolated desktop testing, start the app with CV2_HOME set to a fresh absolute directory. Workspaces are bound to one account. A project pairing code grants only the selected remote controls and cannot sign you into the owner account.

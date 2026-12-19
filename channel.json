@@ -1,0 +1,9 @@
+{
+  "version": "0.2.0",
+  "packages": {
+    "Rillforge-CLI-macOS-arm64.tar.gz": "1861fa3baa6dca07bec848df82d561e62a7bebf9e02f0ac86be2ee9f3590ea20",
+    "Rillforge-Linux-x64.tar.gz": "f3a15a0f9da29f4e2a4d22d747dbe414eb4b533e3448418298bf564752503d03",
+    "Rillforge-Windows-x64.zip": "7cbd81ada7c4fdbc6b199ac1bf1542622f3f0478c20f42c50e48c16515d4e0ed",
+    "Rillforge-macOS-arm64.dmg": "1d056d3a86b060d0e178b1bc5707791650f7cdcefcb2ab0220f6b17744868b75"
+  }
+}

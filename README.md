@@ -10,13 +10,13 @@ This repository hosts distribution materials and documentation. A build is avail
 
 | Platform | Package |
 | --- | --- |
-| macOS on Apple silicon | Desktop DMG or CLI tarball |
-| Windows x64 | Installer or portable ZIP |
-| Linux x64 | Debian package, AppImage or portable tarball |
-| Android | Release APK |
+| macOS on Apple silicon | [Desktop DMG](https://github.com/avlasov-co/rillforge/releases/download/v0.2.0/Rillforge-macOS-arm64.dmg) · [CLI](https://github.com/avlasov-co/rillforge/releases/download/v0.2.0/Rillforge-CLI-macOS-arm64.tar.gz) |
+| Windows x64 | [Installer](https://github.com/avlasov-co/rillforge/releases/download/v0.2.0/Rillforge-Windows-x64-Setup.exe) · [Portable ZIP](https://github.com/avlasov-co/rillforge/releases/download/v0.2.0/Rillforge-Windows-x64.zip) |
+| Linux x64 | [Debian](https://github.com/avlasov-co/rillforge/releases/download/v0.2.0/Rillforge-Linux-x64.deb) · [AppImage](https://github.com/avlasov-co/rillforge/releases/download/v0.2.0/Rillforge-Linux-x64.AppImage) · [Portable](https://github.com/avlasov-co/rillforge/releases/download/v0.2.0/Rillforge-Linux-x64.tar.gz) |
+| Android | [Release APK](https://github.com/avlasov-co/rillforge/releases/download/v0.2.0/Rillforge-Android-release.apk) |
 | iOS | Separate Apple distribution. No public IPA. |
 
-Availability varies by signing and platform review status. Always check the publisher information and signed hashes in the release notes before installing.
+**Windows builds have no Authenticode publisher signature.** Windows may display an unknown publisher warning. The Mac app is Developer ID signed and notarized. Verify the signed checksums for every platform before installing.
 
 ## Choose a connection
 
